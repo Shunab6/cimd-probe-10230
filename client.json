@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/Shunab6/cimd-probe-10230/main/client.json", "client_name": "aave-cimd-probe-10230", "redirect_uris": ["https://aave.com/cb"], "grant_types": ["authorization_code"], "response_types": ["code"], "token_endpoint_auth_method": "none", "post_logout_redirect_uris": ["https://aave.com/postlogout"]}
